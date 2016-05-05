@@ -1,0 +1,1 @@
+Comproso aims to simplify test development and distribution. Nonetheless, test developers and test users have to consider ethical and legal restrictions of test distribution and use. See the [ITC Guidlines](https://www.intestcom.org/page/5) for an example.
