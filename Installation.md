@@ -12,6 +12,7 @@ Coming soon…
 
 ## Creating a comproso-laravel app
 As there are two different modes, two different apps are necessary.
+
 1. [comproso/laboratory](https://github.com/comproso/laboratory) for a laboratory (i.e. local) setting.
 2. For web testing we provide comproso/app. Please feel free to contact us via the [comproso website](https://comproso.org) if you are interested in web-based use of Comproso. Currently, we are not providing a comproso/app version on GitHub, because we want to ensure that web-based implementations of Comproso meet some (data) security requirements.
 
