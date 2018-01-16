@@ -42,6 +42,7 @@ wrapper_type | html tags | none | only for wrappers: choose a HTML type, e.g., `
 
 ### Comproso\Elements\Leise\Models\LeiseElement
 A Complex Problem Solving element. This element type can be found [here](https://github.com/comproso/element-leise).
+
 argument | values | default | description
 ---------|--------|---------|------------
 label | string | none | displayed label
