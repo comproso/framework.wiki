@@ -29,6 +29,8 @@ proceed | boolean value | 0 | mark an element as to be recorded/calculated/...
 
 
 ### Comproso\Elements\Collection\Models\ContentElement
+Basic assessment elements. These include especially available HTML form elements as well as a HTML wrapper element. This element type can be found [here](https://github.com/comproso/element-collection).
+
 argument | values | default | description
 ---------|--------|---------|------------
 type | valid types | none | available are: text, input or wrapper
@@ -39,6 +41,7 @@ wrapper_type | html tags | none | only for wrappers: choose a HTML type, e.g., `
 
 
 ### Comproso\Elements\Leise\Models\LeiseElement
+A Complex Problem Solving element. This element type can be found [here](https://github.com/comproso/element-leise).
 argument | values | default | description
 ---------|--------|---------|------------
 label | string | none | displayed label
